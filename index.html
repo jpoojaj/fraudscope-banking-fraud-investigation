@@ -20,8 +20,9 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
 .ins li{margin:7px 0}.ins b{color:var(--red)}.rec{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.rec:last-child{border:0}.rec em{font-style:normal;font-size:11px;font-weight:700;color:#fff;background:var(--red);border-radius:6px;padding:2px 7px;height:fit-content}
 .rec em.p2{background:var(--amb)}.rec em.p3{background:#b7950b}.tier{display:flex;height:26px;border-radius:8px;overflow:hidden;margin:6px 0 10px}.tier div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:700}
 .wrap{overflow-x:auto}footer{color:var(--mute);font-size:12px;margin-top:26px}
+.pjwm{position:fixed;bottom:14px;right:16px;z-index:9999;background:rgba(15,20,36,.82);color:#fff;padding:6px 14px;border-radius:999px;font-size:12.5px;font-weight:600;letter-spacing:.03em;border:1px solid rgba(255,255,255,.25);font-family:Inter,system-ui,Segoe UI,Arial,sans-serif}
 </style></head><body>
-<header><h1>FRAUDSCOPE &nbsp;|&nbsp; Banking Fraud Investigation Dashboard</h1><p>PaySim simulated mobile-money data &middot; 6,362,620 transactions &middot; 31 days &middot; amounts in simulated currency units</p></header>
+<header><h1>FRAUDSCOPE &nbsp;|&nbsp; Banking Fraud Investigation Dashboard</h1><p>PaySim simulated mobile-money data &middot; 6,362,620 transactions &middot; 31 days &middot; amounts in simulated currency units · Built by Pooja J</p></header>
 <main>
 <div class="bar"><b>Transaction type</b><span id="chips"></span></div>
 <div class="grid k" id="kpis"></div>
@@ -88,4 +89,4 @@ $('rec').innerHTML=[['p1','Hold TRANSFER / CASH_OUT that empties the sender acco
 ['p2','Tighten limits 00:00-07:59','Lower hold thresholds when staffing is lowest'],['p2','Escalate tickets of 1M or more','Manual review, cap at 10M'],['p2','Run the ML score beside the rules','Champion/challenger before go-live'],
 ['p3','Watch TRANSFER-then-CASH_OUT chains on new destinations','Graph / velocity monitoring'],['p3','Keep PAYMENT, DEBIT, CASH_IN low-friction','No fraud seen: avoid false declines']].map(r=>`<div class="rec"><em class="${r[0]}">${r[0].toUpperCase()}</em><div><b>${r[1]}</b><br><span style="color:var(--mute)">${r[2]}</span></div></div>`).join('');
 render();
-</script></body></html>
+</script><div class="pjwm">Pooja J · jpoojaj.github.io</div></body></html>
