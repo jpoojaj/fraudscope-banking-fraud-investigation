@@ -2,7 +2,6 @@
 <title>FraudScope | Fraud Investigation Dashboard</title>
 <style>
 :root{--bg:#f3f5fa;--card:#fff;--ink:#1b2437;--mute:#64708a;--line:#e2e7f0;--navy:#1f3864;--red:#c0392b;--amb:#e67e22;--teal:#0f7b8a;--grn:#27ae60;--vio:#7d3c98}
-@media(prefers-color-scheme:dark){:root{--bg:#0f1524;--card:#18213a;--ink:#e8ecf6;--mute:#93a0bd;--line:#2a3555;--navy:#2b4a85}}
 *{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink)}
 header{background:linear-gradient(120deg,#1f3864,#0f7b8a);color:#fff;padding:22px 5vw}header h1{margin:0;font-size:24px;letter-spacing:.3px}header p{margin:4px 0 0;opacity:.85;font-size:13px}
 main{max-width:1280px;margin:0 auto;padding:18px 4vw 40px}
@@ -21,7 +20,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
 .rec em.p2{background:var(--amb)}.rec em.p3{background:#b7950b}.tier{display:flex;height:26px;border-radius:8px;overflow:hidden;margin:6px 0 10px}.tier div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:700}
 .wrap{overflow-x:auto}footer{color:var(--mute);font-size:12px;margin-top:26px}
 .pjwm{position:fixed;bottom:14px;right:16px;z-index:9999;background:rgba(15,20,36,.82);color:#fff;padding:6px 14px;border-radius:999px;font-size:12.5px;font-weight:600;letter-spacing:.03em;border:1px solid rgba(255,255,255,.25);font-family:Inter,system-ui,Segoe UI,Arial,sans-serif}
-</style><style id="pjbg">html::before{content:"";position:fixed;top:0;left:0;right:0;bottom:0;z-index:2147483000;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='520' height='270'><text x='20' y='150' transform='rotate(-24 260 135)' font-family='Arial,sans-serif' font-size='18' font-weight='700' fill='%23333333' fill-opacity='0.42'>DEMO ONLY %C2%B7 Pooja J %C2%B7 jpoojaj.github.io</text></svg>")}</style></head><body>
+</style><style id="pjbg">html::before{content:"";position:fixed;top:0;left:0;right:0;bottom:0;z-index:2147483000;pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='520' height='270'><text x='20' y='150' transform='rotate(-24 260 135)' font-family='Arial,sans-serif' font-size='18' font-weight='700' fill='%23333333' fill-opacity='0.42'>ProjectKits %C2%B7 For demo purposes only</text></svg>")}</style></head><body>
 <header><h1>FRAUDSCOPE &nbsp;|&nbsp; Banking Fraud Investigation Dashboard</h1><p>PaySim simulated mobile-money data &middot; 6,362,620 transactions &middot; 31 days &middot; amounts in simulated currency units · Built by Pooja J</p></header>
 <main>
 <div class="bar"><b>Transaction type</b><span id="chips"></span></div>
@@ -89,4 +88,4 @@ $('rec').innerHTML=[['p1','Hold TRANSFER / CASH_OUT that empties the sender acco
 ['p2','Tighten limits 00:00-07:59','Lower hold thresholds when staffing is lowest'],['p2','Escalate tickets of 1M or more','Manual review, cap at 10M'],['p2','Run the ML score beside the rules','Champion/challenger before go-live'],
 ['p3','Watch TRANSFER-then-CASH_OUT chains on new destinations','Graph / velocity monitoring'],['p3','Keep PAYMENT, DEBIT, CASH_IN low-friction','No fraud seen: avoid false declines']].map(r=>`<div class="rec"><em class="${r[0]}">${r[0].toUpperCase()}</em><div><b>${r[1]}</b><br><span style="color:var(--mute)">${r[2]}</span></div></div>`).join('');
 render();
-</script><div class="pjwm">Pooja J · jpoojaj.github.io</div></body></html>
+</script><div class="pjwm">ProjectKits · For demo purposes only</div></body></html>
